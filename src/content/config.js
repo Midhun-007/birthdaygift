@@ -8,7 +8,7 @@
 
 export const SITE_CONFIG = {
   // Replace with her name / pet name
-  recipientName: 'Dr. Scoobe',
+  recipientName: 'Dr. Scoobee',
 
   // Secret phrase for the Gate screen (checked case-insensitively)
   secretPhrase: 'baby',
